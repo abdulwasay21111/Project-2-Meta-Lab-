@@ -1,0 +1,295 @@
+.nav-btn{
+    font-size: 14px;
+    padding: 7px 30px !important;
+    background-color: #1977CC;
+    border: none;
+    color: white;
+}
+.nav-bg{
+    background-color: white !important;
+}
+
+
+
+
+
+#home{
+    padding-top: 70px;
+    padding-bottom: 90px;
+    background-image: url(../img/hero-bg.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+.for1card{
+    background-color: #1977CC;
+}
+.for-others{
+    background-color: rgba(255, 255, 255, 0.696);
+}
+.extra-icn i{
+    display: flex;
+    justify-content: center;
+    font-size: 45px;
+    color: #1977CC;
+}
+
+
+
+
+
+
+
+#about{
+    padding-top: 60px;
+    padding-bottom: 40px;
+}
+.about-point1{
+    display: flex;
+    align-items: center;
+}
+
+
+
+
+.departments{
+    background-color: #F1F7FC;
+    padding-top: 80px;
+    padding-bottom: 70px;
+}
+
+.nurse-icn {
+    width: 54px;
+    height: 54px;
+    border-radius: 100%;
+    background-color: #1977CC;
+    color: white;
+    margin: 0px auto;
+    position: relative;
+    z-index: 100;
+     
+    
+    
+
+}
+
+.nurse-icn i{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+   
+}
+.firstdep-info{
+    padding: 50px 20px 10px 20px    ;
+       margin: -22px 0px;
+       
+       
+}
+
+
+
+
+
+
+
+#services{
+    padding-top: 50px;
+}
+.for-underline{
+   background-color: #b7b6b6;
+    width: 15%;
+    height: 2px;
+    margin: auto;
+}
+.services1{
+    border: 1px solid rgb(214, 214, 214);
+    padding: 50px 10px;
+    transition: all 0.2s ease;
+}
+/* .services1-icon{
+    border: 1px solid red;
+    width: 50%;
+} */
+ .services1 i{
+    color: white    ;
+    border: none;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #1977CC;
+    border-radius: 5px;
+    box-shadow: -7px -6px 0px 0px #D1E4F5;
+ }
+ .services1:hover{
+    background-color: #1977CC;
+    .services1-content{
+        color: white;
+    }
+ }
+
+
+
+
+
+
+
+
+
+ .appointments{
+    padding-top: 80px;
+ }
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+ #doctors{
+    padding-top: 80px;
+ }
+.mem1-img img{
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+}
+.mem1-img{
+   
+   
+    text-align: center;
+    
+}
+ .mem-info{
+    
+    margin-left: 30px;
+  
+ }
+ .doc-card1{
+    box-shadow: 0px 2px 15px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    border-radius: 10px;
+    transition: all 0.4s ease;
+ }
+ .doc-card1:hover{
+    transform: translateY(-10px);
+    
+ }
+ .for-m-icons{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+ }
+  .for-m-icons i{
+    font-size: 20px;
+    color: #585454;
+    
+    padding: 5px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    background-color: #e8e6e6;
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+  .questions{
+    padding-top: 70px;
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+#gallery{
+    padding-top: 80px;
+}
+  .g-1{
+    width: 100%;
+
+  }
+  .g-1 img{
+    width: 100%;
+  }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  #contact{
+    padding-top: 80px;
+    padding-bottom: 80px;
+  }
+  .loc-icn{
+    
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #1977CC
+;
+  }
+  .loc-icn i{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+  }
+
+
+
+
+
+
+
+
+
+
+
+footer{
+    border-top: 1px solid #b2cfea;
+}
+  .foot2 a{
+    text-decoration: none;
+  }
+  .foot2 a{
+    font-size: 13px;
+    color: #585454;
+  }
+  .foot2 h4{
+    font-size: 18px;
+    font-weight: 700;
+    color: #2C4964;
+  }
